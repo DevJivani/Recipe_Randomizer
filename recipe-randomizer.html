@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Randomizer</title>
+    <link rel="stylesheet" href="recipe-randomizer.css">
+</head>
+<body>
+    <header>
+        <h1>Recipe Randomizer</h1>
+
+        
+    </header>
+    <nav >
+        <button id="logout">Logout</button>   
+    </nav>
+    <main>
+        <div class="grid-container">
+            <section id="random-recipes">
+                <div style="text-align: center;">
+                    <button id="get-random-recipe">Get Random Recipes</button>
+                    <br>
+                </div>
+                <br>
+                <div id="recipe-display"></div>
+            </section>
+
+            <section id="common-ingredients">
+                <h2 style="text-align: center;">Common Ingredients</h2>
+                <br>
+                <div id="ingredient-list"></div>
+            </section>
+
+            <section id="ingredient-search">
+                <h2 style="text-align: center;">Search Recipes by Ingredient</h2>
+                <br>
+                <form id="ingredient-form">
+                    <div style="text-align: center;">
+                        <input type="text" id="ingredient-input" placeholder="Enter an ingredient" required>
+                        <button type="submit">Search</button>
+                    </div>
+                </form>
+                <div id="search-results"></div>
+            </section>
+
+            <section id="favorite-recipes">
+                <h2 style="text-align: center;">Favorite Recipes</h2>
+                <br>
+                
+                <div style="text-align: center;">
+                    <button id="view-favorites">View Favorite Recipes</button>
+                </div>
+                <br>
+                <div id="favorite-list"></div>
+            </section>
+        </div>
+
+        <section id="recipe-details" style="display: none;">
+            <h2 id="details-title"></h2>
+            <img id="details-image" src="" alt="Recipe Image">
+            <h3>Ingredients:</h3>
+            <ul id="details-ingredients"></ul>
+            <h3>Instructions:</h3>
+            <ul id="details-instructions"></ul>
+            <h3>Video:</h3>
+            
+            <div id="video-container" style="display: none; margin-top: 20px; grid-gap: 15px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));"></div>
+        </section>
+    </main>
+
+    
+
+    <script src="recipe-randomizer.js"></script>
+</body>
+</html>

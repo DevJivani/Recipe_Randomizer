@@ -1,0 +1,150 @@
+
+    /* Reset some default browser styles */
+    body, h1, h2, h3, p, ul, li {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        color: #E0E0E0; /* Light grey text for dark theme */
+    }
+
+    /* Main body style */
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #1e1e1e; /* Dark background color */
+        color: #E0E0E0; /* Light text color for readability */
+    }
+
+    /* Header style */
+    header {
+        background-color: #333; /* Slightly lighter than body */
+        color: #E0E0E0;
+        text-align: center;
+        padding: 1.5rem; /* Increased padding for better spacing */
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Soft shadow for depth */
+    }
+
+    /* Main container style */
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 2rem;
+    }
+
+    /* Section style for content blocks */
+    section {
+        width: 100%;
+        max-width: 800px;
+        margin-bottom: 2rem;
+        background-color: #282828; /* Darker section background */
+        padding: 1.5rem;
+        border-radius: 8px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3); /* Shadow for a lifted effect */
+    }
+
+    /* Button styles */
+    button {
+        background-color: #4CAF50; /* Green button */
+        color: white;
+        border: none;
+        padding: 0.8rem 1.2rem;
+        margin: 0.5rem;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+        background-color: #45a049; /* Slightly lighter on hover */
+    }
+
+    /* Recipe and ingredient display area styles */
+    #recipe-display, #ingredient-list, #search-results {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem; /* Even spacing between items */
+        justify-content: center;
+    }
+
+    /* Recipe and ingredient card styles */
+    .recipe, .ingredient {
+        background-color: #333; /* Darker card background */
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        overflow: hidden;
+        text-align: center;
+        width: 200px; /* Consistent width */
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+    }
+
+    .recipe:hover, .ingredient:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.4); /* More pronounced shadow on hover */
+    }
+
+    /* Image inside cards */
+    .recipe img, .ingredient img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-bottom: 1px solid #444; /* Border separating image and text */
+    }
+
+    /* Titles inside cards */
+    .recipe h3, .ingredient p {
+        margin: 0.8rem;
+        font-size: 1rem;
+        color: #E0E0E0; /* Consistent text color */
+    }
+
+    /* Recipe details section */
+    #recipe-details {
+        width: 100%;
+        max-width: 800px;
+        background-color: #282828;
+        padding: 1.5rem;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        display: none;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #details-title {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    #details-image {
+        width: 100%;
+        height: auto;
+        margin-bottom: 1rem;
+        border-radius: 5px;
+    }
+
+    #details-ingredients, #details-instructions {
+        width: 100%;
+        list-style-type: none;
+        padding: 0;
+        color: #ccc; /* Slightly lighter for contrast */
+    }
+
+    #details-ingredients li, #details-instructions li {
+        background-color: #333;
+        padding: 0.5rem;
+        margin-bottom: 0.5rem;
+        border-radius: 4px;
+    }
+
+    /* Video styling */
+    #details-video {
+        width: 100%;
+        height: 315px;
+        border: none;
+        margin-top: 1rem;
+        border-radius: 5px;
+    }

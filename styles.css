@@ -1,0 +1,231 @@
+/*'cae8fefd2e8e428d804798b4d41e38cc','da88beadcc444310badf7c70c9f6e685', '2cc70322a1b44fab8b469341460a78ef', '459fbebe5d684ea1927841b88ec42231', 'cae8fefd2e8e428d804798b4d41e38cc', '824932e071ba44c4bbab3c5b2603d7bd'*/
+/* Reset some default browser styles */
+
+/* body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+.container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 14px;
+    margin: 10px 0 5px;
+}
+
+input {
+    width: 370px;
+    padding: 10px;
+    margin: 5px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+p {
+    text-align: center;
+} */
+
+  
+/* Container for input and icon */
+.input-container {
+    position: relative;
+    width: 100%;
+}
+
+/* Styling for the input field */
+.input-container input {
+    padding-right: 40px; /* Adjust padding to make space for the icon */
+}
+
+/* Icon styling */
+.input-container .icon {
+    position: absolute;
+    right: 24px;
+    top: 37%;
+    transform: translateY(-50%);
+    color: #666;
+    font-size: 18px;
+}
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body background inspired by food ingredients */
+body {
+    background: linear-gradient(to bottom right, #ffecd2, #fcb69f); /* Warm, food-inspired colors */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-image: url('https://www.transparenttextures.com/patterns/food.png'); /* Subtle food texture */
+}
+
+/* Container for the login/register form */
+.container {
+    background-color: #fff;
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.1);
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    background-image: url('https://www.transparenttextures.com/patterns/cubes.png'); /* Subtle texture on the form */
+}
+
+.container:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 30px 50px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading styling with food-themed touch */
+h2 {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #d35400; /* Food-inspired orange */
+    position: relative;
+    font-family: 'Caveat', cursive; /* Slightly playful food font */
+}
+
+h2::after {
+    content: '🍽'; /* Food emoji separator */
+    font-size: 20px;
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Label and input field styles */
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+    display: block;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: #fef6e4; /* Light cream color */
+    box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.05);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+    border-color: #e67e22;
+    box-shadow: 0px 0px 8px rgba(230, 126, 34, 0.3);
+    outline: none;
+}
+
+/* Button styling with food theme */
+button {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    background: linear-gradient(45deg, #f39c12, #e74c3c); /* Orange and red gradient, like spices */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0px 5px 15px rgba(243, 156, 18, 0.3);
+    transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(45deg, #e74c3c, #f39c12); /* Flip the gradient for a tasty effect */
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 20px rgba(231, 76, 60, 0.3);
+}
+
+button:active {
+    transform: scale(0.98);
+    box-shadow: 0px 5px 10px rgba(231, 76, 60, 0.2);
+}
+
+/* Form toggle link styling */
+p {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+}
+
+a {
+    color: #e67e22;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #d35400;
+    text-decoration: underline;
+}
+
+/* Subtle animations for form switching */
+.hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(0.95);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.active {
+    opacity: 1;
+    pointer-events: all;
+    transform: scale(1);
+}
+
+/* Media query for mobile responsiveness */
+@media (max-width: 768px) {
+    .container {
+        padding: 30px;
+    }
+
+    input {
+        padding: 12px;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
